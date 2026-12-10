@@ -1,0 +1,15 @@
+{"injuries": [
+ {"id": "8", "displayName": "Detroit Lions", "injuries": [
+  {"status": "Questionable", "date": "2026-12-10T03:54Z", "shortComment": "Smith (ankle) didn\u2019t practice Wednesday, the team's official site reports.",
+   "details": {"fantasyStatus": {"abbreviation": "QUESTIONABLE"}, "type": "Ankle", "returnDate": "2026-12-13"},
+   "athlete": {"displayName": "Runner Smith", "position": {"abbreviation": "RB"}, "team": {"abbreviation": "DET"},
+               "headshot": {"href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png"}}},
+  {"status": "Active", "date": "2026-12-10T03:54Z", "shortComment": "Jones (knee) was a full participant in practice Thursday.",
+   "details": {"type": "Knee"},
+   "athlete": {"displayName": "Catcher Jones", "position": {"abbreviation": "WR"}, "team": {"abbreviation": "DET"},
+               "links": [{"href": "https://www.espn.com/nfl/player/_/id/12345/catcher-jones"}]}}]},
+ {"id": "28", "displayName": "Washington Commanders", "injuries": [
+  {"status": "Injured Reserve", "date": "2026-12-09T03:54Z", "shortComment": "Brown's (hamstring) practice window won't be opened this week.",
+   "details": {"type": "Hamstring"},
+   "athlete": {"displayName": "Tight Brown", "position": {"abbreviation": "TE"}, "team": {"abbreviation": "WAS"}}}]}
+]}
