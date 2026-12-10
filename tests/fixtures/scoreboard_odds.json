@@ -1,0 +1,14 @@
+{"season": {"year": 2026}, "week": {"number": 15}, "events": [
+ {"id": "401", "date": "2026-12-18T01:15Z", "competitions": [{"competitors": [
+   {"homeAway": "home", "team": {"id": "24", "abbreviation": "LAC"}},
+   {"homeAway": "away", "team": {"id": "25", "abbreviation": "SF"}}],
+   "odds": [{"provider": {"name": "DraftKings"}, "details": "SF -13.5", "overUnder": 46.5, "spread": 13.5,
+             "awayTeamOdds": {"favorite": true}, "homeTeamOdds": {"favorite": false}}]}]},
+ {"id": "402", "date": "2026-12-20T18:00Z", "competitions": [{"competitors": [
+   {"homeAway": "home", "team": {"id": "28", "abbreviation": "WSH"}},
+   {"homeAway": "away", "team": {"id": "21", "abbreviation": "PHI"}}],
+   "odds": [{"provider": {"name": "DraftKings"}, "details": "WSH -3", "overUnder": 44.0, "spread": -3.0}]}]},
+ {"id": "403", "date": "2026-12-21T01:20Z", "competitions": [{"competitors": [
+   {"homeAway": "home", "team": {"id": "1", "abbreviation": "ATL"}},
+   {"homeAway": "away", "team": {"id": "2", "abbreviation": "BUF"}}]}]}
+]}

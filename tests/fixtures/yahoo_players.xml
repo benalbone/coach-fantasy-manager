@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fantasy_content xmlns="http://fantasysports.yahooapis.com/fantasy/v2/base.rng" xmlns:yahoo="http://www.yahooapis.com/v1/base.rng" xml:lang="en-US">
+ <league><league_key>461.l.12345</league_key><players count="2">
+  <player><player_key>461.p.41111</player_key><name><full>Waiver Wonder</full></name><editorial_team_abbr>NYJ</editorial_team_abbr>
+   <display_position>WR</display_position><percent_owned><coverage_type>week</coverage_type><value>34</value></percent_owned></player>
+  <player><player_key>461.p.42222</player_key><name><full>Stream Kicker</full></name><status>Q</status><editorial_team_abbr>Ind</editorial_team_abbr>
+   <display_position>K</display_position><ownership><ownership_type>waivers</ownership_type></ownership>
+   <percent_owned><value>12</value></percent_owned></player>
+ </players></league>
+</fantasy_content>

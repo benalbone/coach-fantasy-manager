@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fantasy_content xmlns="http://fantasysports.yahooapis.com/fantasy/v2/base.rng" xmlns:yahoo="http://www.yahooapis.com/v1/base.rng" xml:lang="en-US">
+ <league><league_key>461.l.12345</league_key><teams count="2">
+  <team><team_key>461.l.12345.t.1</team_key><team_id>1</team_id><name>Gridiron Gang</name><faab_balance>37</faab_balance>
+   <managers><manager><manager_id>1</manager_id><nickname>Alex</nickname></manager></managers>
+   <roster><coverage_type>week</coverage_type><week>14</week><players count="3">
+    <player><player_key>461.p.33393</player_key><name><full>Bijan Robinson</full><first>Bijan</first><last>Robinson</last></name>
+     <status>Q</status><injury_note>Ankle</injury_note><editorial_team_abbr>Atl</editorial_team_abbr><bye_weeks><week>5</week></bye_weeks>
+     <display_position>RB</display_position><selected_position><coverage_type>week</coverage_type><week>14</week><position>RB</position></selected_position></player>
+    <player><player_key>461.p.30123</player_key><name><full>Garrett Wilson</full></name><editorial_team_abbr>SF</editorial_team_abbr>
+     <display_position>WR</display_position><selected_position><position>BN</position></selected_position></player>
+    <player><player_key>461.p.100008</player_key><name><full>Detroit</full></name><editorial_team_abbr>Det</editorial_team_abbr>
+     <display_position>DEF</display_position><selected_position><position>DEF</position></selected_position></player>
+   </players></roster></team>
+  <team><team_key>461.l.12345.t.2</team_key><team_id>2</team_id><name>Sunday Funday</name><faab_balance>81</faab_balance>
+   <managers><manager><nickname>Sam</nickname></manager></managers>
+   <roster><players count="1">
+    <player><player_key>461.p.40001</player_key><name><full>Puka Nacua</full></name><editorial_team_abbr>LAR</editorial_team_abbr>
+     <display_position>WR</display_position><selected_position><position>WR</position></selected_position></player>
+   </players></roster></team>
+ </teams></league>
+</fantasy_content>
