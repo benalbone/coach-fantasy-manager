@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fantasy_content xmlns="http://fantasysports.yahooapis.com/fantasy/v2/base.rng" xmlns:yahoo="http://www.yahooapis.com/v1/base.rng" xml:lang="en-US" yahoo:uri="/fantasy/v2/users;use_login=1/games;game_keys=nfl/leagues" time="40ms" copyright="Data provided by Yahoo! and STATS, LLC">
+ <users count="1"><user><guid>ABCDEF</guid><games count="1"><game>
+  <game_key>461</game_key><game_id>461</game_id><name>Football</name><code>nfl</code><type>full</type><season>2026</season>
+  <leagues count="2">
+   <league><league_key>461.l.12345</league_key><league_id>12345</league_id><name>Office League</name>
+    <url>https://football.fantasysports.yahoo.com/f1/12345</url><draft_status>postdraft</draft_status><num_teams>12</num_teams>
+    <scoring_type>head</scoring_type><current_week>14</current_week><season>2026</season></league>
+   <league><league_key>461.l.67890</league_key><league_id>67890</league_id><name>Family Keeper</name>
+    <url>https://football.fantasysports.yahoo.com/f1/67890</url><draft_status>postdraft</draft_status><num_teams>10</num_teams>
+    <scoring_type>head</scoring_type><current_week>14</current_week><season>2026</season></league>
+  </leagues></game></games></user></users>
+</fantasy_content>

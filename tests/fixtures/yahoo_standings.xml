@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fantasy_content xmlns="http://fantasysports.yahooapis.com/fantasy/v2/base.rng" xmlns:yahoo="http://www.yahooapis.com/v1/base.rng" xml:lang="en-US">
+ <league><standings><teams count="2">
+  <team><team_key>461.l.12345.t.2</team_key><name>Sunday Funday</name><waiver_priority>9</waiver_priority><faab_balance>81</faab_balance>
+   <team_standings><rank>1</rank><points_for>1544.2</points_for><points_against>1302.9</points_against><outcome_totals><wins>10</wins><losses>3</losses><ties>0</ties></outcome_totals></team_standings></team>
+  <team><team_key>461.l.12345.t.1</team_key><name>Gridiron Gang</name><waiver_priority>2</waiver_priority><faab_balance>37</faab_balance>
+   <team_standings><rank>5</rank><points_for>1480.0</points_for><points_against>1490.5</points_against><outcome_totals><wins>6</wins><losses>7</losses><ties>0</ties></outcome_totals></team_standings></team>
+ </teams></standings></league>
+</fantasy_content>

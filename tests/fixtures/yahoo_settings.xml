@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fantasy_content xmlns="http://fantasysports.yahooapis.com/fantasy/v2/base.rng" xmlns:yahoo="http://www.yahooapis.com/v1/base.rng" xml:lang="en-US">
+ <league><league_key>461.l.12345</league_key><league_id>12345</league_id><name>Office League</name><num_teams>12</num_teams>
+  <current_week>14</current_week><season>2026</season><league_type>private</league_type>
+  <settings>
+   <draft_type>live</draft_type><is_auction_draft>0</is_auction_draft><scoring_type>head</scoring_type>
+   <uses_playoff>1</uses_playoff><playoff_start_week>15</playoff_start_week><num_playoff_teams>6</num_playoff_teams>
+   <uses_playoff_reseeding>0</uses_playoff_reseeding><waiver_type>FR</waiver_type><waiver_rule>gametime</waiver_rule>
+   <uses_faab>1</uses_faab><faab_budget>100</faab_budget><waiver_time>2</waiver_time><trade_end_date>2026-11-21</trade_end_date>
+   <trade_ratify_type>commish</trade_ratify_type><trade_reject_time>1</trade_reject_time><max_keepers>2</max_keepers>
+   <roster_positions>
+    <roster_position><position>QB</position><position_type>O</position_type><count>1</count></roster_position>
+    <roster_position><position>WR</position><position_type>O</position_type><count>3</count></roster_position>
+    <roster_position><position>RB</position><position_type>O</position_type><count>2</count></roster_position>
+    <roster_position><position>TE</position><position_type>O</position_type><count>1</count></roster_position>
+    <roster_position><position>W/R/T</position><position_type>O</position_type><count>1</count></roster_position>
+    <roster_position><position>K</position><position_type>K</position_type><count>1</count></roster_position>
+    <roster_position><position>DEF</position><position_type>DT</position_type><count>1</count></roster_position>
+    <roster_position><position>BN</position><count>6</count></roster_position>
+    <roster_position><position>IR</position><count>1</count></roster_position>
+   </roster_positions>
+   <stat_categories><stats>
+    <stat><stat_id>4</stat_id><enabled>1</enabled><name>Passing Yards</name><display_name>Pass Yds</display_name></stat>
+    <stat><stat_id>5</stat_id><enabled>1</enabled><name>Passing Touchdowns</name><display_name>Pass TD</display_name></stat>
+    <stat><stat_id>11</stat_id><enabled>1</enabled><name>Receptions</name><display_name>Rec</display_name></stat>
+    <stat><stat_id>12</stat_id><enabled>1</enabled><name>Receiving Yards</name><display_name>Rec Yds</display_name></stat>
+   </stats></stat_categories>
+   <stat_modifiers><stats>
+    <stat><stat_id>4</stat_id><value>0.04</value></stat>
+    <stat><stat_id>5</stat_id><value>4</value></stat>
+    <stat><stat_id>11</stat_id><value>0.5</value></stat>
+    <stat><stat_id>12</stat_id><value>0.1</value></stat>
+   </stats></stat_modifiers>
+  </settings></league>
+</fantasy_content>
