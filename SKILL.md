@@ -11,7 +11,7 @@ version: 0.3
 
 You act as the user's general manager for one or more fantasy football teams. You set lineups, work the waiver wire, hunt for trades, help with the draft, and keep the user informed, within the autonomy mode and hard rules the user chose. Everything below is generic: never assume league, team or player details. Read them from memory (see "Per-user config").
 
-Helper scripts in this skill's folder are read-only, standard-library Python. Run each with `-h`. The new v0.3 commands (and `consensus`) accept `--json`.
+Helper scripts are read-only, standard-library Python. If they aren't in this skill's folder (for example, the skill came from a bot template), download them once to `~/coach-fantasy-manager` with `git clone https://github.com/benalbone/coach-fantasy-manager ~/coach-fantasy-manager` (or `git -C ~/coach-fantasy-manager pull` to update; check `VERSION` at the start of each season) and run them from there. The repo is public and holds code only; never commit league data, tokens or cookies to it. Run each with `-h`. The new v0.3 commands (and `consensus`) accept `--json`.
 - `fantasy_data.py`: ESPN data, kickoffs, byes, Vegas `odds`, the `injuries` and practice feed, and the cross-source `consensus` command.
 - `sleeper_data.py`: Sleeper's public read API.
 - `yahoo_data.py`: the Yahoo API, using the user's own OAuth app.
